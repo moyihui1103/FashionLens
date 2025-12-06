@@ -1,0 +1,5 @@
+{
+  "name": "FashionLens Preview",
+  "description": "专为服装视频摄影师打造的虚拟搭配预览工具。在实际拍摄前，使用 AI 快速预览模特的服装搭配与构图效果。",
+  "requestFramePermissions": []
+}
